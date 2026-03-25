@@ -1,0 +1,76 @@
+{
+  "packageDirectories": [
+    {
+      "versionName": "ver 0.2",
+      "versionNumber": "1.1.2.NEXT",
+      "path": "force-app",
+      "default": false,
+      "package": "Demo2GMP",
+      "versionDescription": ""
+    },
+    {
+      "versionName": "ver 0.1",
+      "versionNumber": "0.1.0.NEXT",
+      "path": "force-app",
+      "default": false,
+      "package": "Test2GMP",
+      "versionDescription": ""
+    },
+    {
+      "versionName": "ver 0.1",
+      "versionNumber": "0.1.0.NEXT",
+      "path": "force-app",
+      "default": false,
+      "package": "Sample2GP",
+      "versionDescription": ""
+    },
+    {
+      "versionName": "ver 0.2",
+      "versionNumber": "1.1.2.NEXT",
+      "path": "force-app",
+      "default": true,
+      "package": "Demo2GMP25",
+      "versionDescription": ""
+    },
+    {
+      "versionName": "ver 0.1",
+      "versionNumber": "0.1.0.NEXT",
+      "path": "force-app",
+      "default": false,
+      "package": "TestUnlockedPkg",
+      "versionDescription": ""
+    },
+    {
+      "versionName": "ver 0.1",
+      "versionNumber": "0.1.0.NEXT",
+      "path": "force-app",
+      "default": false,
+      "package": "My2GP2026",
+      "versionDescription": ""
+    }
+  ],
+  "namespace": "V1TestPackage",
+  "sfdcLoginUrl": "https://login.salesforce.com",
+  "sourceApiVersion": "65.0",
+  "packageAliases": {
+    "Demo2GMP": "0HoQy0000000xT7KAI",
+    "Demo2GMP@1.0.0-1": "04tQy000000G2NdIAK",
+    "Test2GMP": "0HoQy0000000xUjKAI",
+    "Test2GMP@0.1.0-1": "04tQy000000G2U5IAK",
+    "Demo2GMP@1.1.0-1": "04tQy000000G5lJIAS",
+    "Demo2GMP@1.1.0-2": "04tQy000000G5mvIAC",
+    "Demo2GMP@1.1.0-3": "04tQy000000G6ELIA0",
+    "Sample2GP": "0HoQy0000000zl3KAA",
+    "Demo2GMP25": "0HoQy000000188PKAQ",
+    "Demo2GMP25@0.1.0-1": "04tQy000000Lbz3IAC",
+    "Demo2GMP25@0.1.0-2": "04tQy000000LcgbIAC",
+    "Test2GMP@0.1.0-2": "04tQy000000Lg5tIAC",
+    "Test2GMP@0.1.0-3": "04tQy000000Lg7VIAS",
+    "Test2GMP@0.1.0-4": "04tQy000000Lg97IAC",
+    "Test2GMP@0.1.0-5": "04tQy000000LgSTIA0",
+    "Test2GMP@0.1.0-6": "04tQy000000LgaXIAS",
+    "Test2GMP@0.1.0-7": "04tQy000000Lgc9IAC",
+    "TestUnlockedPkg": "0HoQy0000001Rm9KAE",
+    "My2GP2026": "0HoQy0000001SzxKAE"
+  }
+}

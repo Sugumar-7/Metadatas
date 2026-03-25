@@ -1,0 +1,14 @@
+<template>
+    <lightning-card title="Account Manager">
+        
+        <lightning-input label="Account Name" value={name} onchange={handleNameChange}></lightning-input>
+        <lightning-input label="Industry" value={industry} onchange={handleIndustryChange}></lightning-input>
+
+        <lightning-button label="Create Account" onclick={createAccount}></lightning-button>
+
+        <template for:each={accounts} for:item="acc">
+            <p key={acc.Id}>{acc.Name} - {acc.Industry}</p>
+        </template>
+
+    </lightning-card>
+</template>
