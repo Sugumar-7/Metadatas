@@ -1,0 +1,19 @@
+{
+  "folders": [
+    {
+      "path": "d:/Salesforce/Test_2GP"
+    }
+  ],
+  "settings": {
+    "eslint.workingDirectories": [
+      "d:/Salesforce/Test_2GP"
+    ],
+    "eslint.validate": [
+      "javascript",
+      "typescript"
+    ],
+    "eslint.options": {
+      "overrideConfigFile": "d:\\Salesforce\\Test_2GP\\.eslintrc.json"
+    }
+  }
+}
